@@ -1,1 +1,1 @@
-Official research code and experiment artifacts for **Heterogeneous Appearance--Composition--Semantic Evidence Fusion for Fine-Grained Industrial Anomaly Diagnosis**.
+We propose V+H, a supervised dual-readout framework that classifies industrial images as normal, logically anomalous, or structurally anomalous.
